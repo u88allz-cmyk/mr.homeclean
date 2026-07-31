@@ -691,9 +691,9 @@ export default function Home() {
       </section>
 
       {/* Section 10: Footer */}
-      <footer className="bg-card py-16 border-t" data-testid="footer">
+      <footer className="bg-card py-8 border-t" data-testid="footer">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-12 mb-12">
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-6">
             <div>
               <div className="flex items-center gap-2 mb-4">
                 <img src={logoImage} alt="미스터홈클린 로고" className="h-10 w-auto" width="853" height="1280" loading="lazy" />
