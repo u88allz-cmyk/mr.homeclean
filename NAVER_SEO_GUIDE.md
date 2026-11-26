@@ -2,7 +2,7 @@
 
 ## ✅ 도메인 설정 완료
 
-도메인: `https://xn--sy2bt5bo3je3p30at7t.store` (미스터홈클린.store)
+도메인: `https://xn--sy2bt5bo3je3p30at7t.com` (미스터홈클린.com)
 
 다음 파일들이 도메인에 맞게 업데이트되었습니다:
 - ✅ `client/public/robots.txt`
@@ -18,7 +18,7 @@
 ### Step 2: 사이트 등록
 1. "웹마스터 도구" 클릭
 2. "사이트 추가" 버튼 클릭
-3. 도메인 입력: `https://xn--sy2bt5bo3je3p30at7t.store`
+3. 도메인 입력: `https://xn--sy2bt5bo3je3p30at7t.com`
 
 ### Step 3: 소유권 확인 (2가지 방법 중 선택)
 
@@ -39,7 +39,7 @@
 ### Step 4: 사이트맵 제출
 1. 소유권 확인 완료 후
 2. "요청" → "사이트맵 제출" 클릭
-3. 사이트맵 URL 입력: `https://xn--sy2bt5bo3je3p30at7t.store/sitemap.xml`
+3. 사이트맵 URL 입력: `https://xn--sy2bt5bo3je3p30at7t.com/sitemap.xml`
 4. "확인" 클릭
 
 ### Step 5: RSS 제출 (선택사항)
@@ -88,7 +88,7 @@
 
 모든 파일이 도메인에 맞게 업데이트되었습니다:
 
-- ✅ robots.txt: `https://xn--sy2bt5bo3je3p30at7t.store/sitemap.xml`
+- ✅ robots.txt: `https://xn--sy2bt5bo3je3p30at7t.com/sitemap.xml`
 - ✅ sitemap.xml: 모든 URL 업데이트 완료
 - ✅ index.html: og:url, canonical, JSON-LD 등 업데이트 완료
 
